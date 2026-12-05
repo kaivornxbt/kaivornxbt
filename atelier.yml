@@ -5,12 +5,12 @@
 username: kaivornxbt
 name: Kaivorn
 theme: pixel
-tagline: one desk so the candle doesn't wait on chrome
+tagline: ai x onchain research, building long tail radar
 about:
-  - tabtax - five tabs bleed the bag, one desk keeps the print
-  - deadair - fader to zero before the plug pull
-  - animated html terminals for pump.fun rounds
-  - ship the clip, not another dashboard tab
+  - long tail radar - how many new solana pools survive day one, live every hour
+  - every daily snapshot hashed onto solana, verifiable in the browser
+  - ai and onchain breakdowns on x, videos made in-house
+  - tabtax, deadair - desks and meters for pump.fun rounds
 stack:
   - html
   - typescript
@@ -24,6 +24,7 @@ socials:
   x: kaivornxbt
   github: kaivornxbt
 repos:
+  - long-tail-radar
   - tabtax
   - deadair
   - autoplay-controller

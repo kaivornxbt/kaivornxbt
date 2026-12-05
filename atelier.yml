@@ -5,9 +5,9 @@
 username: kaivornxbt
 name: Kaivorn
 theme: pixel
-tagline: ai x onchain research, building long tail radar
+tagline: ai x onchain research, building afterlaunch
 about:
-  - long tail radar - how many new solana pools survive day one, live every hour
+  - afterlaunch - what happens to new solana pools after launch, live every hour
   - every daily snapshot hashed onto solana, verifiable in the browser
   - ai and onchain breakdowns on x, videos made in-house
   - tabtax, deadair - desks and meters for pump.fun rounds
@@ -24,7 +24,7 @@ socials:
   x: kaivornxbt
   github: kaivornxbt
 repos:
-  - long-tail-radar
+  - afterlaunch
   - tabtax
   - deadair
   - autoplay-controller

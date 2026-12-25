@@ -18,7 +18,7 @@
   <img src="./atelier/languages.5ae7a670.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.4a38983a.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.f74cfdc4.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/kaivornxbt/afterlaunch"><img src="./atelier/repo-1.014593b1.svg" width="49%" alt="afterlaunch"/></a>
@@ -29,6 +29,6 @@
 
 <p align="center"><img src="./atelier/stack.95b5a3d7.svg" width="100%" alt="Tech stack"/></p>
 
-<p align="center"><img src="./atelier/footer.a121fc44.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.d6ae2d97.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
